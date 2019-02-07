@@ -1,1 +1,22 @@
+# Beteiligte
+Das Redewiedergabe-Korpus wurde von den Projektmitgliedern des DFG-geförderten Projekts "Redewiedergabe. Eine literatur- und sprachwissenschaftliche Korpusanalyse" erstellt: [Annelen Brunner](http://www1.ids-mannheim.de/lexik/personal/brunner.html) (IDS Mannheim), Stefan Engelberg (IDS Mannheim), [Fotis Jannidis](http://www.jannidis.de/person.html) (Universität Würzburg), [Ngoc Duyen Tanja Tu](https://perso.ids-mannheim.de/seiten/tu.html) (IDS Mannheim), [Lukas Weimer](https://www.germanistik.uni-wuerzburg.de/lehrstuehle/computerphilologie/mitarbeiter/weimer/) (Universität Würzburg).
+
+Projekthomepage: [www.redewiedergabe.de](http://www.redewiedergabe.de)
+
+# Quellen und Textmaterial
+Das Redewiedergabe-Korpus ist ein historisches Korpus fiktionaler und nicht-fiktionaler Texte. Diese Texte stammen aus dem Zeitraum 1840-1920 und beruhen auf drei Textquellen: 
+* Erzähltexte aus der Digitalen Bibliothek, in TEI-Format konvertiert vom [Projekt TextGrid](https://textgrid.de/digitale-bibliothek)
+* Texte der Zeitschrift "Die Grenzboten", digitalisiert von der [Universitätsbibliothek Bremen](http://brema.suub.uni-bremen.de/grenzboten), in TEI-Format konvertiert durch das [Deutsche Textarchiv](http://www.deutschestextarchiv.de/doku/textquellen#grenzboten) und vom Redewiedergabe-Projekt OCR-korrigiert
+* Texte aus dem Mannheimer Korpus Historischer Zeitungen und Zeitschriften, bereitgestellt vom [Institut für Deutsche Sprache Mannheim](https://repos.ids-mannheim.de/mkhz-beschreibung.html) und konvertiert durch das [Deutsche Textarchiv](http://www.deutschestextarchiv.de/doku/textquellen#mkhz).
+
+Das Korpus enthält keine Volltexte, sondern Auschnitte ('Samples') von mindestens 500 Wörtern bei Texten der Digitalen Bibliothek bzw. mindestens 200 Wörtern bei Zeitungstexten. Diese Ausschnitte sind randomisiert so gezogen, dass keine Dekade, keine Zeitung/Zeitschrift und kein Autor überrepräsentiert wird. Außerdem enthält jedes Sample Metadaten mit Informationen über Texttype, Fiktionalität, Narrativität und - sofern auffindbar - Titel und Autor.
+
+# Annotation
+Das Korpus enthält eine detaillierte Annotation mit Redewiedergabeformen. Dies umfasst die vier Typen direkte (Er sagte: "Ich bin hungrig."), indirekte (Er sagte, er sei hungrig.), freie indirekte (Wo sollte er jetzt etwas zu Essen herbekommen?) und erzählte (Er sprach über Restaurants.) in den drei Medien Rede, Gedanke oder Schrift. Außerdem sind Attribute wie Einbettungsgrad, Nicht-Faktizität, Grenzfälle, pragmatische und metaphorische Verwendung annotiert, sowie Rahmenformeln, Redeeinleiter und Sprecher.
+
+Die detaillierten Annotationsrichtlinien sind verfügbar unter [redewiedergabe.de/richtlinien/richtlinien.html](http://redewiedergabe.de/richtlinien/richtlinien.html)
+
+# Größe
+Das Korpus in seiner aktuellen Form besteht aus insgesamt 620 Samples 361.245 Tokens. Die Tokenzahl verteilt sich in etwa ausgeglichen auf fiktionale und nicht-fiktionale Texte. Darin sind insgesamt 9.451 Instanzen von Redewiedergabe annotiert, sowie zahlreiche Zusatzinformationen wie die oben genannten Attribute, Redeeinleitungen und Sprecher.
+
 
