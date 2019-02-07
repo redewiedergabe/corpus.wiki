@@ -35,18 +35,20 @@ Da die Redewiedergabe-Annotationen sowohl zahlreiche Attribute haben, als auch v
 * Die nähere Bestimmung des Attributs border wird hinter dem Zeichen `=` (Gleichheitszeichen) angegeben (z.B. border=state)
 * Alternative Werte werden mit dem Zeichen `_` (Unterstrich) voneinander abgerenzt. Diese kann für die Angaben Typ (z.B. indirect_freeIndirect) und Medium (z.B. speech_thought) auftreten.
 
-# Struktur der Annotationen für frame, speaker und intexpr
-Diese Annotationen bestehen immer aus einem Annotationsnamen (frame, speaker, intexpr), dem Zeichen `.` (Punkt), und der zugehörigen ID.
-
-Speaker und intexpr können mehrere IDs haben, welche mit dem Zeichen `_` (Unterstrich) voneinander abgerenzt sind
-
-# Beispiele
+Beispiel:
 
 `direct.speech.3|reported.thought.6.nonfact.border=state`
 
 Token hat zwei überlappende Annotationen:
 * Auf level 1: direct speech mit ID=3
 * Auf level 2: reported thought mit ID=6 und Attributen "nonfact" und "border" mit dem Wert "state".
+
+# Struktur der Annotationen für frame, speaker und intexpr
+Diese Annotationen bestehen immer aus einem Annotationsnamen (frame, speaker, intexpr), dem Zeichen `.` (Punkt), und der zugehörigen ID.
+
+Speaker und intexpr können mehrere IDs haben, welche mit dem Zeichen `_` (Unterstrich) voneinander abgerenzt sind
+
+Beispiel:
 
 `speaker.12_19`
 
