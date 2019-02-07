@@ -18,7 +18,7 @@ Referenzen:
 |-----------|-----------------------------------------------------------------------------------------------------|---------------------------|
 | tok       | Token (Tokenisierung mit CAB)                                                                        | Oberfläche                |
 | normtok   | Token in normalisierter Schreibung (erstellt mit CAB)                                           | NLP-Information           |
-| lemma     | Lemma (erstellt mit DTA-CAB)                                                                        | NLP-Information           |
+| lemma     | Lemma (erstellt mit CAB)                                                                        | NLP-Information           |
 | pos       | morphologische Information (erstellt mit CAB)                                                   | NLP-Information           |
 | rfpos     | morphologische Information (erstellt mit dem RF-Tagger)                                             | NLP-Information           |
 | sentstart | Information, ob das Token am Satzanfang steht; Werte: yes/no (Satzendeerkennung beruht auf CAB) | NLP-Information           |
