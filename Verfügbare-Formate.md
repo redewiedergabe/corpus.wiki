@@ -14,20 +14,20 @@ Das Korpus setzt sich zusammen aus einzelnen UTF-8 kodierten Dateien mit der End
 
 Neben den Annotationen des Redewiedergabe-Projekts werden auch automatisch erstellte morpho-syntaktische Informationen zur Verfügung gestellt. 
 
-| Spalte    | Beschreibung                                                                                        |
-|-----------|-----------------------------------------------------------------------------------------------------|
-| tok       | Token (erstellt mit DTA-CAB)                                                                        |
-| normtok   | Token in normalisierter Schreibung (erstellt mit DTA-CAB)                                           |
-| lemma     | Lemma (erstellt mit DTA-CAB)                                                                        |
-| pos       | morphologische Information (erstellt mit DTA-CAB)                                                   |
-| rfpos     | morphologische Information (erstellt mit dem RF-Tagger)                                             |
-| sentstart | Information, ob das Token am Satzanfang steht; Werte: yes/no (Satzendeerkennung beruht auf DTA-CAB) |
-| stwr      | Redewiedergabe-Annotation (Form siehe unten)                                                        |
-| frame     | Redeeinleitungsphrase                                                                               |
-| speaker   | Sprecher                                                                                            |
-| intexpr   | Redeeinleitungswort/-wörter                                                                         |
+| Spalte    | Beschreibung                                                                                        | Typ                       |
+|-----------|-----------------------------------------------------------------------------------------------------|---------------------------|
+| tok       | Token (Tokenisierung mit CAB)                                                                        | Oberfläche                |
+| normtok   | Token in normalisierter Schreibung (erstellt mit CAB)                                           | NLP-Information           |
+| lemma     | Lemma (erstellt mit DTA-CAB)                                                                        | NLP-Information           |
+| pos       | morphologische Information (erstellt mit CAB)                                                   | NLP-Information           |
+| rfpos     | morphologische Information (erstellt mit dem RF-Tagger)                                             | NLP-Information           |
+| sentstart | Information, ob das Token am Satzanfang steht; Werte: yes/no (Satzendeerkennung beruht auf CAB) | NLP-Information           |
+| stwr      | Redewiedergabe-Annotation (Form siehe unten)                                                        | Redewiedergabe-Annotation |
+| frame     | Redeeinleitungsphrase                                                                               | Redewiedergabe-Annotation |
+| speaker   | Sprecher                                                                                            | Redewiedergabe-Annotation |
+| intexpr   | Redeeinleitungswort/-wörter                                                                         | Redewiedergabe-Annotation |
 
-Die verwendeten NLP-Werkzeuge sind:
-* Tokenisierung,  
+Referenzen für die verwendeten NLP-Werkzeuge
+CAB ("Cascaded Analysis Broker" for error-tolerant linguistic analysis): Jurish, B. Finite-state Canonicalization Techniques for Historical German. PhD thesis, Universität Potsdam, 2012 (defended 2011). URN urn:nbn:de:kobv:517-opus-55789. [Dokumentation](http://odo.dwds.de/~moocow/software/DTA-CAB)    
 
 
