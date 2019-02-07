@@ -1,5 +1,7 @@
 # Beteiligte
-Das Redewiedergabe-Korpus wurde von den Projektmitgliedern des DFG-geförderten Projekts "Redewiedergabe. Eine literatur- und sprachwissenschaftliche Korpusanalyse" erstellt: [Annelen Brunner](http://www1.ids-mannheim.de/lexik/personal/brunner.html) (IDS Mannheim), Stefan Engelberg (IDS Mannheim), [Fotis Jannidis](http://www.jannidis.de/person.html) (Universität Würzburg), [Ngoc Duyen Tanja Tu](https://perso.ids-mannheim.de/seiten/tu.html) (IDS Mannheim), [Lukas Weimer](https://www.germanistik.uni-wuerzburg.de/lehrstuehle/computerphilologie/mitarbeiter/weimer/) (Universität Würzburg).
+Das Redewiedergabe-Korpus wurde von den Projektmitgliedern des DFG-geförderten Projekts "Redewiedergabe. Eine literatur- und sprachwissenschaftliche Korpusanalyse" in einer Kooperation zwischen dem [Institut für Deutsche Sprache Mannheim](http://www1.ids-mannheim.de/lexik/home.html) ([Abteilung Lexik](http://www1.ids-mannheim.de/lexik/home.html)) und der [Universität Würzburg](https://www.uni-wuerzburg.de) ([Lehrstuhl für Computerphilologie und Neuere Deutsche Literaturgeschichte](https://www.germanistik.uni-wuerzburg.de/no_cache/lehrstuehle/computerphilologie)) erstellt. 
+
+Beteiligte Personen: [Annelen Brunner](http://www1.ids-mannheim.de/lexik/personal/brunner.html) (IDS Mannheim), [Stefan Engelberg](http://www1.ids-mannheim.de/lexik/personal/engelberg.html) (IDS Mannheim), [Fotis Jannidis](http://www.jannidis.de/person.html) (Universität Würzburg), [Ngoc Duyen Tanja Tu](https://perso.ids-mannheim.de/seiten/tu.html) (IDS Mannheim), [Lukas Weimer](https://www.germanistik.uni-wuerzburg.de/lehrstuehle/computerphilologie/mitarbeiter/weimer/) (Universität Würzburg).
 
 Projekthomepage: [www.redewiedergabe.de](http://www.redewiedergabe.de)
 
