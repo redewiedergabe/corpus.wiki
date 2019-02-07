@@ -27,5 +27,5 @@ Genauere statistische Angaben
 
 # Format
 Das Korpus ist in zwei Formaten verfügbar:
-* Spaltenbasiertes Textformat
+* [Spaltenbasiertes Textformat](https://github.com/redewiedergabe/corpus/wiki/Spaltenbasiertes-Textformat)
 * XML-Format
