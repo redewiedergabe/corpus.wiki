@@ -23,4 +23,9 @@ Die detaillierten Annotationsrichtlinien sind verfügbar unter [redewiedergabe.d
 # Größe
 Das Korpus in seiner aktuellen Form besteht aus insgesamt 620 Samples 361.245 Tokens. Die Tokenzahl verteilt sich in etwa ausgeglichen auf fiktionale und nicht-fiktionale Texte. Darin sind insgesamt 9.451 Instanzen von Redewiedergabe annotiert, sowie zahlreiche Zusatzinformationen wie die oben genannten Attribute, Redeeinleitungen und Sprecher.
 
+Genauere statistische Angaben
 
+# Format
+Das Korpus ist in zwei Formaten verfügbar:
+* Spaltenbasiertes Textformat
+* XML-Format
