@@ -1,5 +1,5 @@
 # Beteiligte
-Das Redewiedergabe-Korpus im DFG-geförderten Projekt "Redewiedergabe. Eine literatur- und sprachwissenschaftliche Korpusanalyse" in einer Kooperation zwischen dem [Institut für Deutsche Sprache Mannheim](http://www1.ids-mannheim.de/lexik/home.html) ([Abteilung Lexik](http://www1.ids-mannheim.de/lexik/home.html)) und der [Universität Würzburg](https://www.uni-wuerzburg.de) ([Lehrstuhl für Computerphilologie und Neuere Deutsche Literaturgeschichte](https://www.germanistik.uni-wuerzburg.de/no_cache/lehrstuehle/computerphilologie)) erstellt. 
+Das Redewiedergabe-Korpus wird im DFG-geförderten Projekt "Redewiedergabe. Eine literatur- und sprachwissenschaftliche Korpusanalyse" in einer Kooperation zwischen dem [Institut für Deutsche Sprache Mannheim](http://www1.ids-mannheim.de/lexik/home.html) ([Abteilung Lexik](http://www1.ids-mannheim.de/lexik/home.html)) und der [Universität Würzburg](https://www.uni-wuerzburg.de) ([Lehrstuhl für Computerphilologie und Neuere Deutsche Literaturgeschichte](https://www.germanistik.uni-wuerzburg.de/no_cache/lehrstuehle/computerphilologie)) erstellt. 
 
 Beteiligte Personen: [Annelen Brunner](http://www1.ids-mannheim.de/lexik/personal/brunner.html) (IDS Mannheim), [Stefan Engelberg](http://www1.ids-mannheim.de/lexik/personal/engelberg.html) (IDS Mannheim), [Fotis Jannidis](http://www.jannidis.de/person.html) (Universität Würzburg), [Ngoc Duyen Tanja Tu](https://perso.ids-mannheim.de/seiten/tu.html) (IDS Mannheim), [Lukas Weimer](https://www.germanistik.uni-wuerzburg.de/lehrstuehle/computerphilologie/mitarbeiter/weimer/) (Universität Würzburg).
 
@@ -21,7 +21,9 @@ Das Korpus enthält eine detaillierte Annotation mit Fomen von Rede-, Gedanken- 
 Die detaillierten Annotationsrichtlinien sind verfügbar unter [redewiedergabe.de/richtlinien/richtlinien.html](http://redewiedergabe.de/richtlinien/richtlinien.html)
 
 # Größe
-Das Korpus in seiner aktuellen Form besteht aus insgesamt 620 Samples 361.245 Tokens. Die Tokenzahl verteilt sich in etwa ausgeglichen auf fiktionale und nicht-fiktionale Texte. Darin sind insgesamt 9.451 Instanzen von Redewiedergabe annotiert, sowie zahlreiche Zusatzinformationen wie die oben genannten Attribute, Redeeinleitungen und Sprecher.
+Aktuell zur Verfügung steht das Beta-Release des Korpus. Bis zum Ende der Projektlaufzeit (Frühjahr 2020) werden noch Erweiterungen und anderes annotiertes Material ergänzt werden.
+
+Das Beta-Release besteht aus insgesamt 620 Samples und 361.245 Tokens. Die Tokenzahl verteilt sich in etwa ausgeglichen auf fiktionale und nicht-fiktionale Textausschnitte. Insgesamt sind 9.451 Instanzen von Redewiedergabe annotiert, sowie zahlreiche Zusatzinformationen wie die oben genannten Attribute, Redeeinleitungen und Sprecher.
 
 Genauere statistische Angaben
 
