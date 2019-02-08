@@ -49,4 +49,3 @@ Beispiel: `digbib_123_2` bedeutet: Dies ist der zweite gezogenen Ausschnitt aus 
 | Sonntags-Blatt                                                                                             | sonntagsblatt      |
 | Der allerneuesten Europäischen Welt- und Staats-Geschichte II. Theil                                       | weltgeschichte     |
 | Wiener Zeitung                                                                                             | wiener             |
-| Die Grenzboten                                                                                             | grenzboten         |
