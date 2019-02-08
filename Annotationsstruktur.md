@@ -35,7 +35,7 @@ Diese Annotationen tragen jeweils nur das obligatorische Attribut id (_Zahl_).
 
 Die ID verknüpft die Annotationen mit einer oder mehreren STWR-Annotationen. 
 
-Speaker- und Intexpr-Annotationen können mehr als eine ID enthalten, wenn sie sich auf mehreren unterschiedliche Annotationen beziehen.
+Speaker- und Intexpr-Annotationen können mehr als eine ID enthalten, wenn sie sich auf mehrere unterschiedliche Annotationen beziehen.
 
 Für eine Frame-Annotation können mehrere Intexpr-Annotationen vorliegen. Dies sind dann entweder koordinierte Elemente oder Teile einer Phrase, die nicht zusammenstehen.
 
