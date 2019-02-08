@@ -31,15 +31,21 @@ _Hinweis: Wert feel für border ist nicht mehr Teil der Annotationsrichtlinien, 
 
 # Annotationen Frame, Speaker und Intexpr
 
-Diese Annotationen tragen jeweils nur das obligatorische Attribut id (_Zahl_).
+Diese Annotationen tragen jeweils nur das obligatorische Attribut id (_Zahl_). Diese ID verknüpft die Annotationen miteinander und mit einer oder mehreren STWR-Annotationen. 
 
-Die ID verknüpft die Annotationen mit einer oder mehreren STWR-Annotationen. 
+Speaker-Annotationen können mehr als eine ID enthalten, wenn sie sich auf mehrere unterschiedliche STWR-Annotationen beziehen.
 
-Speaker- und Intexpr-Annotationen können mehr als eine ID enthalten, wenn sie sich auf mehrere unterschiedliche Annotationen beziehen.
+Frame-Annotationen können nur STWR-Annotationen mit den Typen direct oder indirect zugeordnet sein. Intexpr-Annotationen können zusätzlich auch STWR-Annotationen mit dem Typ reported zugeordnet sein. Speaker-Annotationen können allen STWR-Typen zugeordnet sein.
 
-Für eine Frame-Annotation können mehrere Intexpr-Annotationen vorliegen. Dies sind dann entweder koordinierte Elemente oder Teile einer Phrase, die nicht zusammenstehen.
+Intexpr-Annotationen befinden sich immer innerhalb von Frame-Annotationen oder von STWR-Annotationen mit dem Typ reported.
 
-Für eine Frame-Annotation können mehrere Speaker-Annotationen vorliegen. Dies sind dann koordinierte Elemente (mehrere Personen).
+Meist ist jeder Frame-Annotation eine Intexpr und eine Speaker-Annotation zugeordnet. Davon gibt es jedoch Abweichungen:
+* Für eine Frame-Annotation können mehrere Intexpr-Annotationen vorliegen. Dies sind dann entweder koordinierte Elemente ("er _bat_ und _bettelte_") oder Teile einer Phrase/mehrteiligem Verb, die nicht zusammenstehen ("er _rief_ laut _aus_").
+* Für eine Frame-Annotation können mehrere Speaker-Annotationen vorliegen. Dies sind dann koordinierte Elemente (mehrere Personen).
+* Es kann Frame-Annotationen geben, denen weder Speaker noch Intexpr zugeordnet ist (wenn diese nicht identifizierbar waren)
+ 
+
+
 
 # Weitere strukturelle Hinweise
 * STWR-Annotationen können ineinander verschachtelt sein. Im Beta-Release ist die maximale Verschachtelungstiefe level=5 (ein Vorkommen).
