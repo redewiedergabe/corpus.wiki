@@ -4,7 +4,7 @@ Um die Bedeutung und Anwendung dieser Kategorien wirklich zu verstehen, empfehle
 
 Schreibung und Formatierung der Attribute weichen in den Ausgabeformaten [Spaltenbasiertes Textformat](https://github.com/redewiedergabe/corpus/wiki/Spaltenbasiertes-Textformat) und XML-Format leicht voneinander ab (siehe Dokumentation der Formate).
 
-# Kategorie STWR (Speech, Thought, Writing Representation)
+# Annotation STWR (Speech, Thought, Writing Representation)
 ## Hauptattribute
 Diese Attribute sind für jede STWR-Annotation ausgefüllt.
 
