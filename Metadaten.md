@@ -20,4 +20,33 @@ Beispiel: `digbib_123_2` bedeutet: Dies ist der zweite gezogenen Ausschnitt aus 
 
 ## Auflösung der Zeitungssiglen der Textquelle mkhz
 
-XXX
+| Zeitung                                                                                                    | Abkürzung          |
+|------------------------------------------------------------------------------------------------------------|--------------------|
+| Badener Zeitung                                                                                            | badener            |
+| Czernowitzer Allg. Zeitung                                                                                 | czernowitzer       |
+| Mährisches Tagblatt                                                                                        | maehrisches        |
+| Marburger Zeitung                                                                                          | marburger          |
+| Reichspost                                                                                                 | reichspost         |
+| St. Galler Volksblatt                                                                                      | stgaller           |
+| Arbeitgeber. Archiv für die gesammte Volkswirtschaft, Central-Anzeiger für Stellen- und Arbeitgebergesuche | arbeitgeber        |
+| Allgemeine Zeitung                                                                                         | augsburg           |
+| Allgemeine Auswanderungs-Zeitung                                                                           | auswanderer        |
+| Deutsche Auswanderer-Zeitung                                                                               | auswandererzeitung |
+| Die Bayerische Presse                                                                                      | bayerische         |
+| Bayreuther Zeitungen                                                                                       | bayreuther         |
+| Berlinische Nachrichten von Staats- und gelehrten Sachen                                                   | berlin             |
+| Berlinische Privilegierte Zeitung                                                                          | berlinpz           |
+| Tübinger Chronik                                                                                           | chronik            |
+| Conversations-Blatt zur Unterhaltung und Belehrung für alle Stände                                         | conversationsblatt |
+| Europa. Wochenschrift für Kultur und Politik                                                               | europa             |
+| Das Heller-Blatt oder Magazin zur Verbreitung gemeinnütziger Kenntnisse                                    | heller             |
+| Märkische Blätter. Wochenblatt für belehrende und angenehme Unterhaltung                                   | maerkische         |
+| Mainzer Journal                                                                                            | mainzerjournal     |
+| Morgenblatt für gebildete Leser                                                                            | morgenblatt        |
+| Das wohlfeilste Panorama des Universums zur erheiternden Belehrung für Jedermann und alle Länder           | panorama           |
+| Das Pfennig-Magazin für Belehrung und Unterhaltung                                                         | pfennig            |
+| Social-politische Blätter                                                                                  | social             |
+| Sonntags-Blatt                                                                                             | sonntagsblatt      |
+| Der allerneuesten Europäischen Welt- und Staats-Geschichte II. Theil                                       | weltgeschichte     |
+| Wiener Zeitung                                                                                             | wiener             |
+| Die Grenzboten                                                                                             | grenzboten         |
