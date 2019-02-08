@@ -33,10 +33,15 @@ _Hinweis: Wert feel für border ist nicht mehr Teil der Annotationsrichtlinien, 
 
 Diese Annotationen tragen jeweils nur das obligatorische Attribut id (_Zahl_).
 
-Die ID verknüpft die Annotationen mit einer oder mehreren STWR-Annotationen. speaker und intExpr können mehr als eine id enthalten, wenn sie sich auf mehreren unterschiedliche Annotationen beziehen.
+Die ID verknüpft die Annotationen mit einer oder mehreren STWR-Annotationen. 
 
-# Strukturelle Hinweise
+Speaker- und Intexpr-Annotationen können mehr als eine ID enthalten, wenn sie sich auf mehreren unterschiedliche Annotationen beziehen.
+
+Für eine Frame-Annotation können mehrere Intexpr-Annotationen vorliegen. Dies sind dann entweder koordinierte Elemente oder Teile einer Phrase, die nicht zusammenstehen.
+
+Für eine Frame-Annotation können mehrere Speaker-Annotationen vorliegen. Dies sind dann koordinierte Elemente (mehrere Personen).
+
+# Weitere strukturelle Hinweise
 * STWR-Annotationen können ineinander verschachtelt sein. Im Beta-Release ist die maximale Verschachtelungstiefe level=5 (ein Vorkommen).
 * Frame-Annotationen können in Ausnahmefällen ebenfalls ineinander verschachtelt sein (ein Vorkommen im Beta-Release).
-* Intexpr-Annotationen umfassen meist nur ein Wort, können aber auch Phrasen umfassen. Für eine Frame-Annotation können mehrere Intexpr-Annotationen vorliegen. Dies sind dann entweder koordinierte Elemente oder Teile einer Phrase, die nicht zusammenstehen.
-* Für eine Frame-Annotation können mehrere Speaker-Annotationen vorliegen. Dies sind dann koordinierte Elemente (mehrere Personen).
+
