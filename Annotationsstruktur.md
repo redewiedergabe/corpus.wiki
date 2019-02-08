@@ -1,4 +1,8 @@
-Dies ist ein Kurzüberblick über die im Redewiedergabe-Korpus verwendeten Annotationen, deren Struktur und Bezeichnungen. Um die Anwendung dieser Kategorien wirklich zu verstehen, empfehlen wir, die [detaillieren Annotationsrichtlinien](http://redewiedergabe.de/richtlinien/richtlinien.html) auf unserer Projekthomepage hinzuzuziehen.
+Dies ist ein Kurzüberblick über die im Redewiedergabe-Korpus verwendeten Annotationen, deren Struktur und Bezeichnungen. 
+
+Um die Bedeutung und Anwendung dieser Kategorien wirklich zu verstehen, empfehlen wir unbedingt, die [detaillierten Annotationsrichtlinien](http://redewiedergabe.de/richtlinien/richtlinien.html) auf unserer Projekthomepage hinzuzuziehen.
+
+Schreibung und Formatierung der Attribute weichen in den Ausgabeformaten [Spaltenbasiertes Textformat](https://github.com/redewiedergabe/corpus/wiki/Spaltenbasiertes-Textformat) und XML-Format leicht voneinander ab (siehe Dokumentation der Formate).
 
 # Kategorie STWR (Speech, Thought, Writing Representation)
 ## Hauptattribute
