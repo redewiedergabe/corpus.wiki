@@ -5,7 +5,7 @@ Das Korpus setzt sich aus mehreren Samples zusammen, wobei jedes Sample einen zu
 Die Dateinamen sind folgendermaßen aufgebaut:
 `textquelle_textid_samplenummer`
 
-Beispiel: `digbib_123_2` bedeutet: Dies ist der zweite gezogenen Ausschnitt aus dem Text mit der ID 123 der Textquelle digbib.
+Beispiel: `digbib_123_2` bedeutet: Dies ist der zweite gezogenen Ausschnitt aus dem Text mit der (projektinternen) ID 123, der aus Textquelle digbib stammt.
  
 # Metadatentabelle
 | Metadatum | Werte                                                                                                     | Beschreibung                                                                                                                                                      |
