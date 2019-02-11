@@ -11,7 +11,7 @@ Kurzüberblick
 Statistiken zum Beta-Release-Korpus  
 
 ***
-Overview
+[The "Redewiedergabe" corpus]("https://github.com/redewiedergabe/corpus/wiki/The-%22Redewiedergabe%22-corpus)
  
 Column-based text format
 
