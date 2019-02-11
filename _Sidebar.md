@@ -1,4 +1,4 @@
-Kurzüberblick                             
+[Das Redewiedergabe-Korpus](https://github.com/redewiedergabe/corpus/wiki/Das-Redewiedergabe-Korpus) 
 
 [Spaltenbasiertes Textformat](https://github.com/redewiedergabe/corpus/wiki/Spaltenbasiertes-Textformat) 
 
@@ -11,7 +11,7 @@ Kurzüberblick
 Statistiken zum Beta-Release-Korpus  
 
 ***
-[The "Redewiedergabe" corpus]("https://github.com/redewiedergabe/corpus/wiki/The-%22Redewiedergabe%22-corpus)
+[The "Redewiedergabe" corpus](https://github.com/redewiedergabe/corpus/wiki/The-%22Redewiedergabe%22-corpus)
  
 Column-based text format
 
