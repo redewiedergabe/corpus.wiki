@@ -4,7 +4,7 @@
 
 [Spaltenbasiertes Textformat](https://github.com/redewiedergabe/corpus/wiki/Spaltenbasiertes-Textformat)
 
-XML-Format
+[XML-Format] (https://github.com/redewiedergabe/corpus/wiki/XML-Format)
 
 ***
 
