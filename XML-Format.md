@@ -2,9 +2,10 @@
 
 Unterordner: xml
 
-Schema: tei_rw_beta_corpus.rng
-
+Das Korpus setzt sich aus TEI-validen XML-Dateien zusammen. Jede davon enthält den Text eines Samples und die Annotationen des Redewiedergabeprojekts. 
 Ein Schema vom Typ RelaxNG XML Syntax wurde erstellt, in dem die TEI Module für Linguistic corpora an das Annotationsschema des Redewiedergabe-Projekts angepasst wurden. Im folgenden Abschnitt wird beschrieben, welche Elemente wie erweitert wurden. 
+
+Schema: tei_rw_beta_corpus.rng
 
 # TEI-Elemente
 |Element|Element-Beschreibung|Attribut|Attribut-Beschreibung|Typ|
