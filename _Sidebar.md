@@ -1,17 +1,12 @@
-[Kurzüberblick](https://github.com/redewiedergabe/corpus/wiki/Das-Redewiedergabe-Korpus)
-
-***
-
-[Spaltenbasiertes Textformat](https://github.com/redewiedergabe/corpus/wiki/Spaltenbasiertes-Textformat)
-
-[XML-Format](https://github.com/redewiedergabe/corpus/wiki/XML-Format)
-
-***
-
-[Annotationsstruktur](https://github.com/redewiedergabe/corpus/wiki/Annotationsstruktur)
-
-[Metadaten](https://github.com/redewiedergabe/corpus/wiki/Metadaten)
-
-***
-
-Statistiken zum Beta-Release-Korpus
+<table align="center">
+    <tr>
+        <td align="center"><img src="docs/img1.png?raw=true" alt="some text"></td>
+        <td align="center">Some other text</td>
+        <td align="center">More text</td>
+    </tr>
+    <tr>
+        <td align="center"><img src="docs/img2.png?raw=true" alt="some text"></td>
+        <td align="center">Some other text 2</td>
+        <td align="center">More text 2</td>
+    </tr>
+</table>
