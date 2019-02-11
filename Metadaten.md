@@ -6,6 +6,8 @@ Die Dateinamen sind folgendermaßen aufgebaut:
 `textquelle_textid_samplenummer`
 
 Beispiel: `digbib_123_2` bedeutet: Dies ist der zweite gezogenen Ausschnitt aus dem Text mit der (projektinternen) ID 123, der aus Textquelle digbib stammt.
+
+Wenn samplenummer 'short' lautet statt einer Zahl, bedeutet dies, dass es sich um einen vollständigen Text handelt (keine Auszug), der weniger als 500 Wörter hat (dies sind immer Texte aus Zeitungen/Zeitschriften).
  
 # Metadatentabelle
 | Metadatum | Werte                                                                                                     | Beschreibung                                                                                                                                                      |
