@@ -15,6 +15,11 @@ Schema: rw_beta_corpus.rng
 |said|Rede-, Gedanken- oder Schreibwiedergabe-Annotation|prag|pragmatisch anderer Zweck der Wiedergabe, z.B. Redewendungen|RW-Annotation|
 |said|Rede-, Gedanken- oder Schreibwiedergabe-Annotation|metaph|metaphorische Wiedergabe|RW-Annotation|
 |said|Rede-, Gedanken- oder Schreibwiedergabe-Annotation|border|Grenzfälle der Wiedergabe, z.B. Gefühle|RW-Annotation|
+|seg|-|id|eindeutiger Identifikator|RW-Annotation|
+|seg|-|type=intExpr|Redeeinleitungswort/-wörter|RW-Annotation|
+|seg|-|type=speaker|Sprecher|RW-Annotation|
+|seg|-|type=frame|Redeeinleitungsphrase|RW-Annotation|
+|seg|-|pos|Position der Redeeinleitungsphrase relativ zur Wiedergabe|RW-Annotation|
 
 
 
