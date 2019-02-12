@@ -13,17 +13,19 @@ The "Redewiedergabe" corpus is a historical corpus of fictional and non-fictiona
 * Texts from the magazine "Die Grenzboten", digitized by [Universitätsbibliothek Bremen](http://brema.suub.uni-bremen.de/grenzboten), converted to TEI format by [Deutsche Textarchiv](http://www.deutschestextarchiv.de/doku/textquellen#grenzboten) and OCR-corrected by the project "Redewiedergabe".
 * Texts from the "Mannheimer Korpus Historischer Zeitungen und Zeitschriften" (Mannheim corpus of historical newspapers and magazines), collected by the [Institut for the German Language Mannheim](https://repos.ids-mannheim.de/mkhz-beschreibung.html) and converted by [Deutsche Textarchiv](http://www.deutschestextarchiv.de/doku/textquellen#mkhz).
 
-The corpus does not consist of complete texts, but of samples. The sample length is at least 500 words for texts from the Digitale Bibliothek and at least 200 words for newspaper/magazine texts. The samples are drawn randomly in a way that no decade, no newspaper/magazine and no author is overrepresented. In addition to that, each sample contains metadata with information about the date, text type, fictionality status and author and title if available.  
+The corpus does not consist of complete texts, but of samples. The sample length is at least 500 words for texts from the Digitale Bibliothek and at least 200 words for newspaper/magazine texts. The samples are drawn randomly from the available material with following additional rules: For the texts from the Digitale Bibliothek, it was enforced that material by each author was considered evenly within a decade. Accordingly, for the texts from MKHZ it was enforced that the different newspapers/magazines were considered evenly. Thus we prevented authors or newspapers with little material from dropping out entirely during the sampling process.
+ 
+Each sample contains metadata with information about the publication date, text type, fictionality status and author and title if available.  
 
 # Annotation
-The corpus contains detailed annotation of instances of speech, thought and writing representation (STWR). We distiguish four main types: direct STWR, indirect STWR, free indirect STWR and reported STWR, as well as the main media speech, thought and writing. In addition to that, we annotate attributes like embedding level, non-factual STWR, borderline cases, pragmatic and metaphoric use, as well as frames, introductory expressions and speakers. 
+The corpus contains detailed annotation of instances of speech, thought and writing representation (STWR). We distiguish four main types: direct STWR (_Er sagte: "Ich bin hungrig."_), indirect STWR (_Er sagte, er sei hungrig._), free indirect STWR (_Wo sollte er jetzt etwas zu Essen herbekommen?_) and reported STWR (_Er sprach über Restaurants._), as well as the main media speech, thought and writing. In addition to that, we annotate attributes like embedding level, non-factual STWR, borderline cases, pragmatic and metaphoric use, as well as frames, introductory expressions and speakers. 
 
 The detailed annotation guidelines are available at [redewiedergabe.de/richtlinien/richtlinien.html](http://redewiedergabe.de/richtlinien/richtlinien.html) (in German).
 
 # Size
 At the moment, the beta-release of the corpus is available. At the end of the project (spring 2020), the corpus will be extended and additional annotated material will be made available.
 
-The beta release contains 620 samples and 361.245 tokens. It contains about as many non-fictional as fictional data. 9.451 have been annotated, as well as additional information like frames, introductional expressions and speakers. 
+The beta release contains 620 samples and 361.245 tokens. It contains about as many non-fictional as fictional data. 9.451 instances have been annotated, as well as additional information like frames, introductional expressions and speakers. 
 
 Detailed statistical data
 
