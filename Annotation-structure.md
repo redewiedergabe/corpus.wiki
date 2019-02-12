@@ -33,7 +33,7 @@ _Note: Value feel for border is no longer part of the annotation guidelines but 
 
 These annotations only have one obligatory attribut, id (_Number_). This ID links the annotations to each other as well as to one or more STWR annotations.
 
-Speaker annotations can contain more than one ID, if they are are associated with several different STWR annotations. 
+Speaker annotations can contain more than one ID, if they are associated with several different STWR annotations. 
 
 Frame annotations can only be linked to STWR annotations with the types direct or indirect. IntExpr annotations can additionally be linked to STWR annotations with the type direct. Speaker annotations can be linked to STWR annotion of any type.
 
