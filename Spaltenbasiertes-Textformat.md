@@ -46,7 +46,7 @@ Token hat zwei überlappende Annotationen:
 # Struktur der Annotationen für frame, speaker und intexpr
 Diese Annotationen bestehen immer aus einem Annotationsnamen (frame, speaker, intexpr), dem Zeichen `.` (Punkt), und der zugehörigen ID.
 
-Speaker und intexpr können mehrere IDs haben, welche mit dem Zeichen `_` (Unterstrich) voneinander abgerenzt sind
+Speaker kann mehrere IDs haben, welche mit dem Zeichen `_` (Unterstrich) voneinander abgerenzt sind
 
 Beispiel:
 
