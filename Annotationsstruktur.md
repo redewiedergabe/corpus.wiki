@@ -12,16 +12,16 @@ Diese Attribute sind für jede STWR-Annotation ausgefüllt.
 |-----------|------------------------------------------|-------------------------------------------------------------------------|
 | type      | direct, freeIndirect, indirect, reported | indirect_freeIndirect                                                   |
 | medium    | speech, thought, writing                 | speech_thought, speech_writing, thought_writing, speech_thought_writing |
-| id        | _Zahl_                                   |                                                                         |
+| id        | _Zahl_                                   |                                                                         
+| level     | _Zahl_  |
 
-Die ID bezieht bezieht sich auf IDs von frame, speaker und intExpr und kann auch getrennte STWR-Annotationen verknüpfen (z.B. durch frame getrennte direkte Wiedergaben). 
+Die ID bezieht bezieht sich auf IDs von frame, speaker und intexpr und kann auch getrennte STWR-Annotationen verknüpfen (z.B. durch frame getrennte direkte Wiedergaben). 
 
 ## Nebenattribute
 Diese Attribute sind optional.
 
 | Kategorie | Werte                                       |
 |-----------|---------------------------------------------|
-| level     | _Zahl_ (wenn fehlend, ist level=1 impliziert) |
 | non-fact  | yes                                         |
 | border    | state, percept, unspec, [feel]              |
 | prag      | yes                                         |
@@ -44,7 +44,6 @@ Meist ist jeder Frame-Annotation eine Intexpr und eine Speaker-Annotation zugeor
 * Für eine Frame-Annotation können mehrere Speaker-Annotationen vorliegen. Dies sind dann koordinierte Elemente (mehrere Personen).
 * Es kann Frame-Annotationen geben, denen weder Speaker noch Intexpr zugeordnet ist (wenn diese nicht identifizierbar waren)
  
-
 
 
 # Weitere strukturelle Hinweise
