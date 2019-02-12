@@ -13,7 +13,7 @@ Diese Attribute sind für jede STWR-Annotation ausgefüllt.
 | type      | direct, freeIndirect, indirect, reported | indirect_freeIndirect                                                   |
 | medium    | speech, thought, writing                 | speech_thought, speech_writing, thought_writing, speech_thought_writing |
 | id        | _Zahl_                                   |                                                                         
-| level     | _Zahl_  |
+| level     | _Zahl_ (beginnend mit 1) |
 
 Die ID bezieht bezieht sich auf IDs von frame, speaker und intexpr und kann auch getrennte STWR-Annotationen verknüpfen (z.B. durch frame getrennte direkte Wiedergaben). 
 
