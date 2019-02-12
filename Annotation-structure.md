@@ -12,7 +12,8 @@ These attributes are obligatory for each STWR annotation.
 |-----------|------------------------------------------|-------------------------------------------------------------------------|
 | type      | direct, freeIndirect, indirect, reported | indirect_freeIndirect                                                   |
 | medium    | speech, thought, writing                 | speech_thought, speech_writing, thought_writing, speech_thought_writing |
-| id        | _Number_                                   |                                                                         |
+| id        | _Number_                                   |                                                                         
+| level     | _Number_  |
 
 The ID refers to the IDs of frame, speaker and intExpr and can also link separated STWR annotations (e.g. direct STWR that is separated by a frame).
 
@@ -21,7 +22,6 @@ These attributes are optional.
 
 | Category | Values                                       |
 |-----------|---------------------------------------------|
-| level     | _Number_ (if missing, level=1 is implied) |
 | non-fact  | yes                                         |
 | border    | state, percept, unspec, [feel]              |
 | prag      | yes                                         |
