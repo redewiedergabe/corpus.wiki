@@ -10,12 +10,17 @@ Projekthomepage: [www.redewiedergabe.de](http://www.redewiedergabe.de)
 # Quellen und Textmaterial
 Das Redewiedergabe-Korpus ist ein historisches Korpus fiktionaler und nicht-fiktionaler Texte. Diese Texte stammen aus dem Zeitraum 1840-1920 und beruhen auf drei Textquellen: 
 * Erzähltexte aus der Digitalen Bibliothek, in TEI-Format konvertiert vom [Projekt TextGrid](https://textgrid.de/digitale-bibliothek)
-* Texte der Zeitschrift "Die Grenzboten", digitalisiert von der [Universitätsbibliothek Bremen](http://brema.suub.uni-bremen.de/grenzboten), in TEI-Format konvertiert durch das [Deutsche Textarchiv](http://www.deutschestextarchiv.de/doku/textquellen#grenzboten) und vom Redewiedergabe-Projekt OCR-korrigiert
-* Texte aus dem Mannheimer Korpus Historischer Zeitungen und Zeitschriften, bereitgestellt vom [Institut für Deutsche Sprache Mannheim](https://repos.ids-mannheim.de/mkhz-beschreibung.html) und konvertiert durch das [Deutsche Textarchiv](http://www.deutschestextarchiv.de/doku/textquellen#mkhz).
+* Texte der Zeitschrift "Die Grenzboten", digitalisiert von der [Universitätsbibliothek Bremen](http://brema.suub.uni-bremen.de/grenzboten) (Quellenangabe: Die Grenzboten: Zeitschrift für Politik, Literatur und Kunst. Berlin : Dt. Verl, 1841-1922. Staats- und Universitätsbibliothek Bremen, Ac 7155 Public Domain Mark 1.0), in das DTA-Basisformat (TEI) konvertiert durch das [Deutsche Textarchiv]. (http://www.deutschestextarchiv.de/doku/textquellen#grenzboten) und vom Redewiedergabe-Projekt OCR-korrigiert
+* Texte aus dem Mannheimer Korpus Historischer Zeitungen und Zeitschriften, bereitgestellt vom [Institut für Deutsche Sprache Mannheim](https://repos.ids-mannheim.de/mkhz-beschreibung.html) und konvertiert ins DTA-Basisformat (TEI) durch das [Deutsche Textarchiv](http://www.deutschestextarchiv.de/doku/textquellen#mkhz).
 
 Das Korpus enthält keine Volltexte, sondern Auschnitte ('Samples') von mindestens 500 Wörtern bei Texten der Digitalen Bibliothek bzw. mindestens 200 Wörtern bei Zeitungstexten. Die Samples wurden randomisiert aus dem vorhandenen Textmaterial gezogen, mit folgenden Besonderheiten: Bei den Texten der Digitalen Bibliothek wurde erzwungen, dass jeder vertretene Autor innerhalb einer Dekade gleichmäßig berücksichtigt wird. Entsprechend wurde beim MKHZ erzwungen, dass die in einer Dekade vertretenen unterschiedlichen Zeitungen/Zeitschriften gleichmäßig berücksichtigt werden. Damit wurde verhindert, dass Autoren bzw. Zeitungen/Zeitschriften mit wenig Material beim Sampling-Prozess vollkommen herausfallen.
 
 Jedes Sample enthält Metadaten mit Informationen über Erscheinungszeitpunkt, Texttyp, Fiktionalität und - sofern auffindbar - Titel und Autor.
+
+# Lizenz
+Die Lizenz für das Redewiedergabe-Korpus ist [CC BY-NC 3.0 DE](https://creativecommons.org/licenses/by-nc-sa/4.0/deed.de?fbclid=IwAR1J_PPGTVEZ2HRue3Rj9BeSDEEu-cj4_BmxbIGO1SOpQUZRTo_wDxEuCHY) (Frei verfügbar und veränderbar - Namensnennung - Nicht-kommerziell - Weitergabe unter gleichen Bedingungen)
+
+Wir bitten um Nennung des Projekts "Redewiedergabe" bezüglich der Annotation, sowie des Deutschen Textarchivs, des Instituts für Deutsche Sprache und der Universitätsbibliothek Bremen bezüglich der zugrunde liegenden Texte.
 
 # Annotation
 Das Korpus enthält eine detaillierte Annotation mit Fomen von Rede-, Gedanken- und Schriftwiedergabe. Unterschieden werden die vier Typen direkte (_Er sagte: "Ich bin hungrig."_), indirekte (_Er sagte, er sei hungrig._), freie indirekte (_Wo sollte er jetzt etwas zu Essen herbekommen?_) und erzählte (_Er sprach über Restaurants._) Wiedergabe, sowie die drei Medien Rede, Gedanke oder Schrift. Außerdem sind Attribute wie Einbettungsgrad, Nicht-Faktizität, Grenzfälle, pragmatische und metaphorische Verwendung annotiert, sowie Rahmenformeln, Redeeinleiter und Sprecher.
