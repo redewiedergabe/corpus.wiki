@@ -21,7 +21,7 @@ Jedes Sample enthält Metadaten mit Informationen über Erscheinungszeitpunkt, T
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons Lizenzvertrag" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Das Redewiedergabe-Korpus ist lizenziert unter einer <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Namensnennung - Nicht-kommerziell - Weitergabe unter gleichen Bedingungen 4.0 International Lizenz</a>.
 
-Wir bitten um Nennung des Projekts "Redewiedergabe" bezüglich der Annotation, sowie des Deutschen Textarchivs, des Instituts für Deutsche Sprache und der Universitätsbibliothek Bremen bezüglich der zugrunde liegenden Texte.
+Wir bitten um Nennung des Projekts "Redewiedergabe" bezüglich der Annotation, sowie des Projekts TextGrid, des Deutschen Textarchivs, des Instituts für Deutsche Sprache und der Universitätsbibliothek Bremen bezüglich der zugrunde liegenden Texte.
 
 # Annotation
 Das Korpus enthält eine detaillierte Annotation mit Fomen von Rede-, Gedanken- und Schriftwiedergabe. Unterschieden werden die vier Typen direkte (_Er sagte: "Ich bin hungrig."_), indirekte (_Er sagte, er sei hungrig._), freie indirekte (_Wo sollte er jetzt etwas zu Essen herbekommen?_) und erzählte (_Er sprach über Restaurants._) Wiedergabe, sowie die drei Medien Rede, Gedanke oder Schrift. Außerdem sind Attribute wie Einbettungsgrad, Nicht-Faktizität, Grenzfälle, pragmatische und metaphorische Verwendung annotiert, sowie Rahmenformeln, Redeeinleiter und Sprecher.
