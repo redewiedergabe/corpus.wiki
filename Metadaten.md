@@ -20,7 +20,8 @@ Wenn samplenummer 'short' lautet statt einer Zahl, bedeutet dies, dass es sich u
 | fictional | yes, no                                                                                                   | Ist der Textausschnitt fiktional?                                                                                                                                 |
 | text_type | Erzähltext, Kommentar, Anzeige, Reportage, Nachrichten, Biographie, Rezension, Reisebericht/Brief, unsure | Texttyp; wenn ein Ausschnitt mehrere Texttypen enthält (z.B. Kommentar und Anzeigen), wird nach dem dominanten Typ klassifiziert oder ansonsten ‚unsure’ vergeben |
 
-## Auflösung der Zeitungssiglen der Textquelle mkhz
+## Auflösung der Zeitungskürzel der Textquelle mkhz
+Die Abkürzungen entsprechen den Benennungen der [Quelltexte im DTA-Archiv](http://www.deutschestextarchiv.de/doku/textquellen#mkhz).
 
 | Zeitung                                                                                                    | Abkürzung          |
 |------------------------------------------------------------------------------------------------------------|--------------------|
