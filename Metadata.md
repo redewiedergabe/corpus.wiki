@@ -21,6 +21,7 @@ If samplenumber is "short" instead of a number, this means that the sample is a 
 | text_type | Erzähltext, Kommentar, Anzeige, Reportage, Nachrichten, Biographie, Rezension, Reisebericht/Brief, unsure | Type of the text; if a sample contains several different texts (e.g. Kommentar and Anzeigen), the dominant type is used for classification or the value is set to 'unsure' |
 
 ## Meaning of the shorthands for periodicals of source mkhz
+The shorthands correspond to the names of the [full texts in the DTA archive](http://www.deutschestextarchiv.de/doku/textquellen#mkhz).
 
 | Periodical | Shorthand          |
 |------------------------------------------------------------------------------------------------------------|--------------------|
