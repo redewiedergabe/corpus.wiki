@@ -15,7 +15,7 @@ Das Redewiedergabe-Korpus ist ein historisches Korpus fiktionaler und nicht-fikt
 
 Das Korpus enthält keine Volltexte, sondern Auschnitte ('Samples') von mindestens 500 Wörtern bei Texten der Digitalen Bibliothek bzw. mindestens 200 Wörtern bei Zeitungstexten. Die Samples wurden randomisiert aus dem vorhandenen Textmaterial gezogen, mit folgenden Besonderheiten: Bei den Texten der Digitalen Bibliothek wurde erzwungen, dass jeder vertretene Autor innerhalb einer Dekade gleichmäßig berücksichtigt wird. Entsprechend wurde beim MKHZ erzwungen, dass die in einer Dekade vertretenen unterschiedlichen Zeitungen/Zeitschriften gleichmäßig berücksichtigt werden. Damit wurde verhindert, dass Autoren bzw. Zeitungen/Zeitschriften mit wenig Material beim Sampling-Prozess vollkommen herausfallen.
 
-Jedes Sample enthält Metadaten mit Informationen über Erscheinungszeitpunkt, Texttyp, Fiktionalität und - sofern auffindbar - Titel und Autor.
+Jedes Sample enthält Metadaten mit Informationen über Erscheinungszeitpunkt, Texttyp, Fiktionalität und - sofern auffindbar - Titel und Autor (genauere Angaben verfügbar unter [Metadaten](https://github.com/redewiedergabe/corpus/wiki/Metadaten)).
 
 # Lizenz
 
