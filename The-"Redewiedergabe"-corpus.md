@@ -29,6 +29,7 @@ The corpus contains detailed annotation of instances of speech, thought and writ
 Each corpus sample was annotated independently by two different people. The final annotation was created by a third person on the basis of those annotations. 
 
 The detailed annotation guidelines are available at [redewiedergabe.de/richtlinien/richtlinien.html](http://redewiedergabe.de/richtlinien/richtlinien.html) (in German).
+
 An overview over the structure of the annotations is available at [Annotation structure](https://github.com/redewiedergabe/corpus/wiki/Annotation-structure).
 
 # Size
