@@ -1,5 +1,5 @@
 # Project
-The "Redewiedergabe" corpus is created by the DFG-funded project "Redewiedergabe. Eine literatur- und sprachwissenschaftliche Korpusanalyse" in a cooperation between the [Institute for German Language Mannheim](http://www1.ids-mannheim.de/lexik/home.html) ([Department Lexik](http://www1.ids-mannheim.de/lexik/home.html)) and the [University of Würzburg](https://www.uni-wuerzburg.de) ([Department of Computational Humanities and the History of Modern German Literature](https://www.germanistik.uni-wuerzburg.de/no_cache/lehrstuehle/computerphilologie)). 
+The "Redewiedergabe" corpus is created by the DFG-funded project "Redewiedergabe. Eine literatur- und sprachwissenschaftliche Korpusanalyse" in a cooperation between the [Leibniz Institute for German Language Mannheim](http://www1.ids-mannheim.de/lexik/home.html) ([Department Lexik](http://www1.ids-mannheim.de/lexik/home.html)) and the [University of Würzburg](https://www.uni-wuerzburg.de) ([Department of Computational Humanities and the History of Modern German Literature](https://www.germanistik.uni-wuerzburg.de/no_cache/lehrstuehle/computerphilologie)). 
 
 Project members: [Annelen Brunner](http://www1.ids-mannheim.de/lexik/personal/brunner.html) (IDS Mannheim), [Stefan Engelberg](http://www1.ids-mannheim.de/lexik/personal/engelberg.html) (IDS Mannheim), [Fotis Jannidis](http://www.jannidis.de/person.html) (University of Würzburg), [Ngoc Duyen Tanja Tu](https://perso.ids-mannheim.de/seiten/tu.html) (IDS Mannheim), [Lukas Weimer](https://www.germanistik.uni-wuerzburg.de/lehrstuehle/computerphilologie/mitarbeiter/weimer/) (University of Würzburg).
 
@@ -10,17 +10,26 @@ Project homepage: [www.redewiedergabe.de](http://www.redewiedergabe.de)
 # Text sources
 The "Redewiedergabe" corpus is a historical corpus of fictional and non-fictional texts. These texts were published between 1840-1920 and were compiled from the following three sources: 
 * Narrative Texts form the 'Digitalen Bibliothek', converted to TEI format by [project TextGrid](https://textgrid.de/digitale-bibliothek)
-* Texts from the magazine "Die Grenzboten", digitized by [Universitätsbibliothek Bremen](http://brema.suub.uni-bremen.de/grenzboten), converted to TEI format by [Deutsche Textarchiv](http://www.deutschestextarchiv.de/doku/textquellen#grenzboten) and OCR-corrected by the project "Redewiedergabe".
+* Texts from the magazine "Die Grenzboten", digitized by [Universitätsbibliothek Bremen](http://brema.suub.uni-bremen.de/grenzboten) (Source: Die Grenzboten: Zeitschrift für Politik, Literatur und Kunst. Berlin: Dt. Verl, 1841-1922. Staats- und Universitätsbibliothek Bremen, Ac 7155 Public Domain Mark 1.0), converted to TEI format by [Deutsche Textarchiv](http://www.deutschestextarchiv.de/doku/textquellen#grenzboten) and OCR-corrected by the project "Redewiedergabe".
 * Texts from the "Mannheimer Korpus Historischer Zeitungen und Zeitschriften" (Mannheim corpus of historical newspapers and magazines), collected by the [Institut for the German Language Mannheim](https://repos.ids-mannheim.de/mkhz-beschreibung.html) and converted by [Deutsche Textarchiv](http://www.deutschestextarchiv.de/doku/textquellen#mkhz).
 
-The corpus does not consist of complete texts, but of samples. The sample length is at least 500 words for texts from the Digitale Bibliothek and at least 200 words for newspaper/magazine texts. The samples are drawn randomly from the available material with following additional rules: For the texts from the Digitale Bibliothek, it was enforced that material by each author was considered evenly within a decade. Accordingly, for the texts from MKHZ it was enforced that the different newspapers/magazines were considered evenly. Thus we prevented authors or newspapers with little material from dropping out entirely during the sampling process.
+The corpus does not consist of complete texts but of text samples. The sample length is at least 500 words for texts from the Digitale Bibliothek and at least 200 words for newspaper/magazine texts. The samples are drawn randomly from the available material with following additional rules: For the texts from the Digitale Bibliothek, it was enforced that material by each author was considered evenly within a decade. Accordingly, for the texts from MKHZ it was enforced that the different newspapers/magazines were considered evenly. Thus we prevented authors or newspapers with little material from dropping out entirely during the sampling process.
  
-Each sample contains metadata with information about the publication date, text type, fictionality status and author and title if available.  
+Each sample contains metadata with information about the publication date, text type, fictionality status and author and title if available (more information: [Metadata](https://github.com/redewiedergabe/corpus/wiki/Metadata)).  
+
+# License
+
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons Lizenzvertrag" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />The "Redewiedergabe" corpus is available under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
+
+We ask you to mentionen the project "Redewiedergabe" regarding the annotation, and the project TextGrid, the Deutsche Textarchiv, the Leibniz Institute for German Language and Universitätsbibliothek Bremen regarding the texts.
 
 # Annotation
 The corpus contains detailed annotation of instances of speech, thought and writing representation (STWR). We distiguish four main types: direct STWR (_Er sagte: "Ich bin hungrig."_), indirect STWR (_Er sagte, er sei hungrig._), free indirect STWR (_Wo sollte er jetzt etwas zu Essen herbekommen?_) and reported STWR (_Er sprach über Restaurants._), as well as the main media speech, thought and writing. In addition to that, we annotate attributes like embedding level, non-factual STWR, borderline cases, pragmatic and metaphoric use, as well as frames, introductory expressions and speakers. 
 
+Each corpus sample was annotated independently by two different people. The final annotation was created by a third person on the basis of those annotations. 
+
 The detailed annotation guidelines are available at [redewiedergabe.de/richtlinien/richtlinien.html](http://redewiedergabe.de/richtlinien/richtlinien.html) (in German).
+An overview over the structure of the annotations is available at [Annotation structure](https://github.com/redewiedergabe/corpus/wiki/Annotation-structure).
 
 # Size
 At the moment, the beta-release of the corpus is available. At the end of the project (spring 2020), the corpus will be extended and additional annotated material will be made available.
