@@ -19,7 +19,7 @@ Jedes Sample enthält Metadaten mit Informationen über Erscheinungszeitpunkt, T
 
 # Lizenz
 
-<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons Lizenzvertrag" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Das Redewiedergabe-Korpus ist lizenziert unter einer <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Namensnennung - Nicht-kommerziell - Weitergabe unter gleichen Bedingungen 4.0 International Lizenz</a>.
+<a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/deed.de"><img alt="Creative Commons Lizenzvertrag" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />Das Redewiedergabe-Korpus ist lizenziert unter einer <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/deed.de">Creative Commons Namensnennung - Nicht-kommerziell - Weitergabe unter gleichen Bedingungen 4.0 International Lizenz</a>.
 
 Wir bitten um Nennung des Projekts "Redewiedergabe" bezüglich der Annotation, sowie des Projekts TextGrid, des Deutschen Textarchivs, des Leibniz-Instituts für Deutsche Sprache und der Universitätsbibliothek Bremen bezüglich der zugrunde liegenden Texte.
 
