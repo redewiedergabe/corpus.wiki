@@ -24,9 +24,13 @@ Jedes Sample enthält Metadaten mit Informationen über Erscheinungszeitpunkt, T
 Wir bitten um Nennung des Projekts "Redewiedergabe" bezüglich der Annotation, sowie des Projekts TextGrid, des Deutschen Textarchivs, des Instituts für Deutsche Sprache und der Universitätsbibliothek Bremen bezüglich der zugrunde liegenden Texte.
 
 # Annotation
-Das Korpus enthält eine detaillierte Annotation mit Fomen von Rede-, Gedanken- und Schriftwiedergabe. Unterschieden werden die vier Typen direkte (_Er sagte: "Ich bin hungrig."_), indirekte (_Er sagte, er sei hungrig._), freie indirekte (_Wo sollte er jetzt etwas zu Essen herbekommen?_) und erzählte (_Er sprach über Restaurants._) Wiedergabe, sowie die drei Medien Rede, Gedanke oder Schrift. Außerdem sind Attribute wie Einbettungsgrad, Nicht-Faktizität, Grenzfälle, pragmatische und metaphorische Verwendung annotiert, sowie Rahmenformeln, Redeeinleiter und Sprecher.
+Das Korpus enthält eine detaillierte Annotation mit Fomen von Rede-, Gedanken- und Schriftwiedergabe. Unterschieden werden die vier Typen direkte (_Er sagte: "Ich bin hungrig."_), indirekte (_Er sagte, er sei hungrig._), freie indirekte (_Wo sollte er jetzt etwas zu Essen herbekommen?_) und erzählte (_Er sprach über Restaurants._) Wiedergabe, sowie die drei Medien Rede, Gedanke oder Schrift. Außerdem sind die Merkmale wie Einbettungsgrad, Nicht-Faktizität, Grenzfälle, pragmatische und metaphorische Verwendung annotiert, sowie Rahmenformeln, Redeeinleiter und Sprecher.
 
-Die detaillierten Annotationsrichtlinien sind verfügbar unter [redewiedergabe.de/richtlinien/richtlinien.html](http://redewiedergabe.de/richtlinien/richtlinien.html)
+Jedes Sample des Korpus wurde von zwei unterschiedlichen Personen unabhängig von einander annotiert. Die finale Annotation wurde auf Basis dieser Annotationen von einer dritten Person erstellt.
+
+Die detaillierten Annotationsrichtlinien sind verfügbar unter [redewiedergabe.de/richtlinien/richtlinien.html](http://redewiedergabe.de/richtlinien/richtlinien.html).
+
+Ein Überblick über die Struktur der Annotationen ist verfügbar unter [Annotationsstruktur](https://github.com/redewiedergabe/corpus/wiki/Annotationsstruktur).
 
 # Größe
 Aktuell zur Verfügung steht das Beta-Release des Korpus. Bis zum Ende der Projektlaufzeit (Frühjahr 2020) werden noch Erweiterungen und anderes annotiertes Material ergänzt werden.
