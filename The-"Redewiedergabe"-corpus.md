@@ -3,7 +3,7 @@ The "Redewiedergabe" corpus is created by the DFG-funded project "Redewiedergabe
 
 Project members: [Annelen Brunner](http://www1.ids-mannheim.de/lexik/personal/brunner.html) (IDS Mannheim), [Stefan Engelberg](http://www1.ids-mannheim.de/lexik/personal/engelberg.html) (IDS Mannheim), [Fotis Jannidis](http://www.jannidis.de/person.html) (University of Würzburg), [Ngoc Duyen Tanja Tu](https://perso.ids-mannheim.de/seiten/tu.html) (IDS Mannheim), [Lukas Weimer](https://www.germanistik.uni-wuerzburg.de/lehrstuehle/computerphilologie/mitarbeiter/weimer/) (University of Würzburg).
 
-In addition, the following people participated in the annotation: Christoph Peterek, Anna Hartmann, Sarah Gorke, Janne Lorenzen, Laura Schäfer, Lisa Sergel und Theresa Valta.
+In addition, the following people participated in the annotation: Sarah Gorke, Anna Hartmann, Janne Lorenzen, Christoph Peterek, Laura Schäfer, Lisa Sergel and Theresa Valta.
 
 Project homepage: [www.redewiedergabe.de](http://www.redewiedergabe.de)
 
