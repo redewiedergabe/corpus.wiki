@@ -3,7 +3,7 @@ Das Redewiedergabe-Korpus wird im DFG-geförderten Projekt "Redewiedergabe. Eine
 
 Beteiligte Personen: [Annelen Brunner](http://www1.ids-mannheim.de/lexik/personal/brunner.html) (IDS Mannheim), [Stefan Engelberg](http://www1.ids-mannheim.de/lexik/personal/engelberg.html) (IDS Mannheim), [Fotis Jannidis](http://www.jannidis.de/person.html) (Universität Würzburg), [Ngoc Duyen Tanja Tu](https://perso.ids-mannheim.de/seiten/tu.html) (IDS Mannheim), [Lukas Weimer](https://www.germanistik.uni-wuerzburg.de/lehrstuehle/computerphilologie/mitarbeiter/weimer/) (Universität Würzburg).
 
-Bei der Annotation mitgewirkt haben zudem: Christoph Peterek, Anna Hartmann, Sarah Gorke, Janne Lorenzen, Laura Schäfer, Lisa Sergel und Theresa Valta.
+Bei der Annotation mitgewirkt haben zudem: Sarah Gorke, Anna Hartmann, Janne Lorenzen, Christoph Peterek, Laura Schäfer, Lisa Sergel und Theresa Valta.
 
 Projekthomepage: [www.redewiedergabe.de](http://www.redewiedergabe.de)
 
