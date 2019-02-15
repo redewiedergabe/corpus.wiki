@@ -21,7 +21,7 @@ Each sample contains metadata with information about the publication date, text 
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons Lizenzvertrag" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br />The "Redewiedergabe" corpus is available under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.
 
-We ask you to mentionen the project "Redewiedergabe" regarding the annotation, and the project TextGrid, the Deutsche Textarchiv, the Leibniz Institute for German Language and Universitätsbibliothek Bremen regarding the texts.
+We ask you to mention the project "Redewiedergabe" regarding the annotation, and the project TextGrid, the Deutsche Textarchiv, the Leibniz Institute for German Language and Universitätsbibliothek Bremen regarding the texts.
 
 # Annotation
 The corpus contains detailed annotation of instances of speech, thought and writing representation (STWR). We distiguish four main types: direct STWR (_Er sagte: "Ich bin hungrig."_), indirect STWR (_Er sagte, er sei hungrig._), free indirect STWR (_Wo sollte er jetzt etwas zu Essen herbekommen?_) and reported STWR (_Er sprach über Restaurants._), as well as the main media speech, thought and writing. In addition to that, we annotate attributes like embedding level, non-factual STWR, borderline cases, pragmatic and metaphoric use, as well as frames, introductory expressions and speakers. 
