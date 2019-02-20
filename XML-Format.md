@@ -8,21 +8,19 @@ Ein Schema vom Typ RelaxNG XML Syntax wurde erstellt, in dem die TEI Module für
 Schema: tei_rw_beta_corpus.rng
 
 # TEI-Elemente
-| Element | Element-Beschreibung                               | Attribut       | Attribut-Beschreibung                                              | Typ           |
-|---------|----------------------------------------------------|----------------|--------------------------------------------------------------------|---------------|
-| said    | STWR-Annotation | id             | eindeutige ID                                                      | RW-Annotation |
-| said    | STWR-Annotation | mode           | Wiedergabetyp                                                      | RW-Annotation |
-| said    | STWR-Annotation | content        | Medium                                                             | RW-Annotation |
-| said    | STWR-Annotation | level          | Grad der Einbettung in andere Wiedergaben                          | RW-Annotation |
-| said    | STWR-Annotation | nonFact        | in der Textwelt nicht wirklich ausgeführte Rede, z.B. hypothetisch | RW-Annotation |
-| said    | STWR-Annotation | prag           | pragmatisch anderer Zweck der Wiedergabe, z.B. Redewendungen       | RW-Annotation |
-| said    | STWR-Annotation | metaph         | metaphorische Wiedergabe                                           | RW-Annotation |
-| said    | STWR-Annotation | border         | Grenzfälle der Wiedergabe, z.B. Gefühle                            | RW-Annotation |
-| seg     | -                                                  | id             | eindeutiger Identifikator                                          | RW-Annotation |
-| seg     | -                                                  | type="frame"   | Redeeinleitungsphrase                                              | RW-Annotation |
-| seg     | -                                                  | pos            | Position der Redeeinleitungsphrase relativ zur Wiedergabe          | STWR-Annotation |
-| seg     | -                                                  | type="speaker" | Sprecher                                                           | RW-Annotation |
-| seg     | -                                                  | type="intExpr" | Redeeinleitungswort/-wörter                                        | RW-Annotation |
-
-
+| Element | Element-Beschreibung | Attribut       | Attribut-Beschreibung                                              |
+|---------|----------------------|----------------|--------------------------------------------------------------------|
+| said    | RW-Annotation        | id             | eindeutige ID                                                      |
+| said    | RW-Annotation        | mode           | Wiedergabetyp                                                      |
+| said    | RW-Annotation      | content        | Medium                                                             |
+| said    | RW-Annotation      | level          | Grad der Einbettung in andere Wiedergaben                          |
+| said    | RW-Annotation      | nonFact        | in der Textwelt nicht wirklich ausgeführte Rede, z.B. hypothetisch |
+| said    | RW-Annotation      | prag           | pragmatisch anderer Zweck der Wiedergabe, z.B. Redewendungen       |
+| said    | RW-Annotation      | metaph         | metaphorische Wiedergabe                                           |
+| said    | RW-Annotation      | border         | Grenzfälle der Wiedergabe, z.B. Gefühle                            |
+| seg     | -                    | id             | eindeutiger Identifikator                                          |
+| seg     | -                    | type="frame"   | Redeeinleitungsphrase                                              |
+| seg     | -                    | pos            | Position der Redeeinleitungsphrase relativ zur Wiedergabe          |
+| seg     | -                    | type="speaker" | Sprecher                                                           |
+| seg     | -                    | type="intExpr" | Redeeinleitungswort/-wörter                                        |
 
