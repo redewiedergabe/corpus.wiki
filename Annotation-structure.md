@@ -3,10 +3,11 @@ This is a short overview over the annotations used in the "Redewiedergabe" corpu
 To really understand the meaning and usage of these categories, we strongly recommend consulting the [detailed annotation guidelines](http://redewiedergabe.de/richtlinien/richtlinien.html) on our project homepage (in German).
 
 Spelling and formatting of the attribute names differ slightly in the output formats [column-based text format](https://github.com/redewiedergabe/corpus/wiki/Column-based-text-format) and XML format (cf. documentation of these formats), but this page explains the general structure and caveats.
-# Footnotes
-The samples of the "Redewiedergabe" corpus sometimes contain footnote text that interrupts the main text. Those are marked with the annotation **note**. This annotation is copied from the original full texts in TEI format.
 
-_Warning:_ Footnote text can interrupt sentences!
+# Note (Footnote text)
+The samples of the "Redewiedergabe" corpus sometimes contain footnote text that interrupts the main text. Those are marked with the annotation **note**. This structural annotation was copied from the original full texts in order to ensure that the footnote text can be separated from the main text if necessary.
+
+_Warning:_ Footnote text can interrupt sentences! Sentences splitting information (in the column-based format) is not correct in these cases.
 
 # Annotation STWR (Speech, Thought, Writing Representation)
 ## Main attributes
