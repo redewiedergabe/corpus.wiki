@@ -30,10 +30,9 @@ Schema: **tei_rw_beta_corpus.rng**
 
 ### Erweiterungen des TEI-Elements `<seg>`
 
-Das Attribut `type` von `<seg>` kodiert, für welche Information der Tag gebraucht wird. Optionen sind: frame, speaker, intExpr.
-
 | Attribut | Werte                   | Attribut-Beschreibung                                     |
 |----------|-------------------------|-----------------------------------------------------------|
 | id       | _Zahl_                    | eindeutige ID                                             |
 | pos      | start, mid, end         | Position der Redeeinleitungsphrase relativ zur Wiedergabe (wenn type=frame) |
 
+Das Attribut `type` von `<seg>` kodiert, für welche Information der Tag gebraucht wird. Optionen sind: frame, speaker, intExpr.
