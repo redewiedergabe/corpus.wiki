@@ -13,30 +13,30 @@ _Achtung:_ Fußnotentexte können auch Sätze unterbrechen!
 ## Hauptattribute
 Diese Attribute sind für jede STWR-Annotation ausgefüllt.
 
-| Kategorie | Werte                                    | Mögliche kombinierte Werte                                                       |
-|-----------|------------------------------------------|-------------------------------------------------------------------------|
-| type      | direct, freeIndirect, indirect, reported | indirect_freeIndirect                                                   |
-| medium    | speech, thought, writing                 | speech_thought, speech_writing, thought_writing, speech_thought_writing |
-| id        | _Zahl_                                   |                                                                         
-| level     | _Zahl_ (beginnend mit 1) |
-
-Die ID bezieht bezieht sich auf IDs von frame, speaker und intexpr und kann auch getrennte STWR-Annotationen verknüpfen (z.B. durch frame getrennte direkte Wiedergaben). 
+| Kategorie | Werte                                    | Mögliche kombinierte Werte                                              | Bedeutung                                                                                                                                                        |
+|-----------|------------------------------------------|-------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| type      | direct, freeIndirect, indirect, reported | indirect_freeIndirect                                                   | Wiedergabetyp                                                                                                                                                    |
+| medium    | speech, thought, writing                 | speech_thought, speech_writing, thought_writing, speech_thought_writing | Medium                                                                                                                                                           |
+| id        | _Zahl_                                   |                                                                         | eindeutige ID; bezieht sich auf die IDs von frame, speaker, intExpr oder verknüpft getrennte STWR-Annotationen (z.B. durch frame getrennte direkte Wiedergaben). |
+| level     | _Zahl_ (beginnend mit 1)                 |                                                                         | Grad der Einbettung in andere Wiedergaben; Wert 1=oberste Ebene                                                                                                  |
 
 ## Nebenattribute
 Diese Attribute sind optional.
 
-| Kategorie | Werte                                       |
-|-----------|---------------------------------------------|
-| non-fact  | yes                                         |
-| border    | state, percept, unspec, [feel]              |
-| prag      | yes                                         |
-| metaph    | yes                                         |
+| Kategorie | Werte                  | Beschreibung                                                       |
+|-----------|------------------------|--------------------------------------------------------------------|
+| non-fact  | yes                    | in der Textwelt nicht wirklich ausgeführte Rede, z.B. hypothetisch |
+| border    | state, percept, unspec | Grenzfälle der Wiedergabe, z.B. Gefühle                            |
+| prag      | yes                    | pragmatisch anderer Zweck der Wiedergabe, z.B. Redewendungen       |
+| metaph    | yes                    | metaphorische Wiedergabe                                           |
 
-_Hinweis: Wert feel für border ist nicht mehr Teil der Annotationsrichtlinien, aber noch bei einigen älteren Annotationen vorhanden._ 
 
 # Annotationen Frame, Speaker und Intexpr
 
-Diese Annotationen tragen jeweils nur das obligatorische Attribut id (_Zahl_). Diese ID verknüpft die Annotationen miteinander und mit einer oder mehreren STWR-Annotationen. 
+| Attribut | Werte                   | Attribut-Beschreibung                                     |
+|----------|-------------------------|-----------------------------------------------------------|
+| id       | _Zahl_                    | eindeutige ID; verknüpft die Annotationen miteinander und mit einer oder mehreren STWR-Annotationen.                                              |
+| pos      | start, mid, end         | nur für Frame: Position der Redeeinleitungsphrase relativ zur Wiedergabe, d.h. Position der Frame relativ zur dazu gehörigen STWR-Annotation; start=davor, mid=eingeschoben, end=nachgestellt)|
 
 Speaker-Annotationen können mehr als eine ID enthalten, wenn sie sich auf mehrere unterschiedliche STWR-Annotationen beziehen.
 
