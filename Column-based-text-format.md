@@ -21,11 +21,12 @@ In addition to the annotations added by the Redewiedergabe project, the files al
 | lemma     | lemma (provided by CAB)                                                                        | NLP information           |
 | pos       | morphological information (provided by CAB)                                                   | NLP information           |
 | rfpos     | morphological information (provided by RF-Tagger)                                             | NLP information           |
-| sentstart | information, whether the token appears at the beginning of a sentence; Values: yes/no (sentence splitting by CAB) | NLP information           |
+| sentstart | information, whether the token appears at the beginning of a sentence; values: yes/no (sentence splitting by CAB) | NLP information           |
 | stwr      | main STWR annotation                                                       | STWR annotation|
 | frame     | frame of the STWR                                                                               | STWR annotation |
 | speaker   | speaker/source of the STWR| STWR annotation |
 | intexpr   | word/s introducing the STWR                                                                         | STWR annotation |
+| note | information whether the words are part of a footnote; values: note/-                                                                        | structural annotation |
 
 # Structure of the main STWR annotation
 The STWR annotation can have many attributes and can be nested. Because of this, the column **stwr** contains complex values.
