@@ -13,7 +13,7 @@ Das Korpus setzt sich aus TEI-validen XML-Dateien zusammen. Jede davon enthält 
 
 Ein Schema vom Typ RelaxNG XML Syntax wurde erstellt, in dem die TEI Module für Linguistic corpora an das Annotationsschema des Redewiedergabe-Projekts angepasst wurden. Im folgenden Abschnitt wird beschrieben, welche Elemente wie erweitert wurden. 
 
-Schema: tei_rw_beta_corpus.rng
+Schema: **tei_rw_beta_corpus.rng**
 
 Erweiterungen des TEI-Elements `<said>` (STWR-Annotationen)
 
@@ -32,7 +32,7 @@ Erweiterungen des Elements `<seg>`
 
 | Attribut | Werte                   | Attribut-Beschreibung                                     |
 |----------|-------------------------|-----------------------------------------------------------|
-| id       | Zahl                    | eindeutige ID                                             |
+| id       | _Zahl_                    | eindeutige ID                                             |
 | pos      | start, mid, end         | Position der Redeeinleitungsphrase relativ zur Wiedergabe (wenn type=frame) |
 | type     | frame, speaker, intExpr | Typus des ausgezeichneten Textelements                    |
 
