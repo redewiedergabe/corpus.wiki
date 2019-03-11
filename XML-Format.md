@@ -7,7 +7,7 @@ Das Korpus setzt sich aus TEI-validen XML-Dateien zusammen. Jede davon enthält 
 ## Aufbau einer Sampledatei
 * TEI-Header mit grundsätzlichen Angaben
 * `<fs>`-Element mit Metadaten des Samples im Stil des Redewiedergabeprojekts (vgl. [Metadaten](https://github.com/redewiedergabe/corpus/wiki/Metadaten)) 
-* Sampletext enthält folgende Tags: `<said>` (STWR-Annotation), `<seg>` (Frame, Speaker, IntExpr-Annotationen), `<note>` (Markierung von Fußnotentext)
+* Der Text des Samples enthält folgende Tags: `<said>` (STWR-Annotation), `<seg>` (Frame, Speaker, IntExpr-Annotationen), `<note>` (Markierung von Fußnotentext), `<p>` (Absatz; umschließt jeweils den gesamten Sampletext)
 
 ## Projektspezifische Erweiterungen der TEI
 
@@ -15,7 +15,7 @@ Ein Schema vom Typ RelaxNG XML Syntax wurde erstellt, in dem die TEI Module für
 
 Schema: **tei_rw_beta_corpus.rng**
 
-Erweiterungen des TEI-Elements `<said>` (STWR-Annotationen)
+### Erweiterungen des TEI-Elements `<said>` (STWR-Annotationen)
 
 | Attribut | Werte                                                                                    | Attribut-Beschreibung                                              |
 |----------|------------------------------------------------------------------------------------------|--------------------------------------------------------------------|
@@ -28,11 +28,11 @@ Erweiterungen des TEI-Elements `<said>` (STWR-Annotationen)
 | metaph   | yes/no                                                                                   | metaphorische Wiedergabe                                           |
 | border   | unspec/state/percept                                                                     | Grenzfälle der Wiedergabe, z.B. Gefühle                            |
 
-Erweiterungen des Elements `<seg>`
+### Erweiterungen des Elements `<seg>`
 
 | Attribut | Werte                   | Attribut-Beschreibung                                     |
 |----------|-------------------------|-----------------------------------------------------------|
 | id       | _Zahl_                    | eindeutige ID                                             |
 | pos      | start, mid, end         | Position der Redeeinleitungsphrase relativ zur Wiedergabe (wenn type=frame) |
-| type     | frame, speaker, intExpr | Typus des ausgezeichneten Textelements                    |
 
+Das `type`-Attribute von `<seg>` markiert, für welche Information der Tag gebraucht wird. Optionen sind: frame, speaker, intExpr
