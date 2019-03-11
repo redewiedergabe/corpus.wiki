@@ -28,7 +28,7 @@ Schema: **tei_rw_beta_corpus.rng**
 | metaph   | yes/no                                                                                   | metaphorische Wiedergabe                                           |
 | border   | unspec/state/percept                                                                     | Grenzfälle der Wiedergabe, z.B. Gefühle                            |
 
-### Erweiterungen des Elements `<seg>`
+### Erweiterungen des TEI-Elements `<seg>`
 
 | Attribut | Werte                   | Attribut-Beschreibung                                     |
 |----------|-------------------------|-----------------------------------------------------------|
