@@ -4,6 +4,11 @@ Um die Bedeutung und Anwendung dieser Kategorien wirklich zu verstehen, empfehle
 
 Schreibung und Formatierung der Attribute weichen in den Ausgabeformaten [Spaltenbasiertes Textformat](https://github.com/redewiedergabe/corpus/wiki/Spaltenbasiertes-Textformat) und XML-Format leicht voneinander ab (siehe Dokumentation der Formate).
 
+# Fußnotentexte
+Die Samples des Redewiedergabe-Projekts enthalten teilweise Fußnoten, welche in den Fließtext eingeschoben sind. Diese sind mit der Annotation `note` markiert. Die Markierung wurde übernommen aus den zugrunde liegenden Volltexten.
+
+_Achtung:_ Fußnotentexte können auch Sätze unterbrechen!
+
 # Annotation STWR (Speech, Thought, Writing Representation)
 ## Hauptattribute
 Diese Attribute sind für jede STWR-Annotation ausgefüllt.
@@ -43,10 +48,10 @@ Meist ist jeder Frame-Annotation eine Intexpr und eine Speaker-Annotation zugeor
 * Für eine Frame-Annotation können mehrere Intexpr-Annotationen vorliegen. Dies sind dann entweder koordinierte Elemente ("er _bat_ und _bettelte_") oder Teile einer Phrase/mehrteiligem Verb, die nicht zusammenstehen ("er _rief_ laut _aus_").
 * Für eine Frame-Annotation können mehrere Speaker-Annotationen vorliegen. Dies sind dann koordinierte Elemente (mehrere Personen).
 * Es kann Frame-Annotationen geben, denen weder Speaker noch Intexpr zugeordnet ist (wenn diese nicht identifizierbar waren)
+* In Ausnahmefällen gibt es Frame-Annotationen ohne zugeordnete STWR-Annotation, wenn die Frame direkt am Ende eines Samples steht. In diesem Fall ist der Wert der ID Null.
  
-
-
 # Weitere strukturelle Hinweise
-* STWR-Annotationen können ineinander verschachtelt sein. Im Beta-Release ist die maximale Verschachtelungstiefe level=5 (ein Vorkommen).
+* STWR-Annotationen sind sehr oft ineinander verschachtelt. Im Beta-Release ist die maximale Verschachtelungstiefe level=5 (ein Vorkommen).
 * Frame-Annotationen können in Ausnahmefällen ebenfalls ineinander verschachtelt sein (ein Vorkommen im Beta-Release).
+
 
