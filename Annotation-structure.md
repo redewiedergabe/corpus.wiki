@@ -29,7 +29,7 @@ These attributes are optional.
 |----------|------------------------|----------------------------------------------------------------------------------|
 | non-fact | yes                    | non-factual STWR, e.g. negated                                                   |
 | border   | state, percept, unspec | borderline cases of STWR (typically for thought representation) e.g. perceptions |
-| prag     | yes                    | STWR with a different pragmatic function, e.g. rhetoric figures                  |
+| prag     | yes                    | STWR with a different pragmatic function, e.g. rhetorical figures                  |
 | metaph   | yes                    | metaphorical STWR                                                                |
 
 # Annotations frame, speaker and intExpr
