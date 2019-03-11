@@ -23,4 +23,5 @@ Schema: tei_rw_beta_corpus.rng
 | seg     | -                    | pos            | Position der Redeeinleitungsphrase relativ zur Wiedergabe          |
 | seg     | -                    | type="speaker" | Sprecher                                                           |
 | seg     | -                    | type="intExpr" | Redeeinleitungswort/-wörter                                        |
+| note | -                    | | Fußnotentext                                        |
 
