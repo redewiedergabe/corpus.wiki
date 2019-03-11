@@ -7,7 +7,7 @@ Das Korpus setzt sich aus TEI-validen XML-Dateien zusammen. Jede davon enthält 
 ## Aufbau einer Sampledatei
 * TEI-Header mit grundsätzlichen Angaben
 * `<fs>`-Element mit Metadaten des Samples im Stil des Redewiedergabeprojekts (vgl. [Metadaten](https://github.com/redewiedergabe/corpus/wiki/Metadaten)) 
-* Der Text des Samples enthält folgende Tags: `<said>` (STWR-Annotation), `<seg>` (Frame, Speaker, IntExpr-Annotationen), `<note>` (Markierung von Fußnotentext), `<p>` (Absatz; umschließt jeweils den gesamten Sampletext)
+* Der Text des Samples enthält folgende Tags: `<said>` (STWR-Annotation), `<seg>` (Frame, Speaker, IntExpr-Annotation), `<note>` (Markierung von Fußnotentext), `<p>` (Absatz; umschließt jeweils den gesamten Sampletext)
 
 ## Projektspezifische Erweiterungen der TEI
 
