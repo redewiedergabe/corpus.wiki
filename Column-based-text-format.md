@@ -4,9 +4,11 @@ Folder: txt
 
 Corpus metadata is available in the file metadata_beta-release.xlsx
 
-The corpus consists of separated UTF-8 coded files with the file ending "tsv" (tab-separed values). Each file contains a sample in a column-based format. The columns are separated by tabstops and each line corresponds to one token of the sample (Tokenization was performed with [CAB](https://kaskade.dwds.de/demo/cab/file) available via [Deutschen Textarchivs](http://www.deutschestextarchiv.de)).
+The corpus consists of separated UTF-8 coded files with the file ending "tsv" (tab-separated values). Each file contains a sample in a column-based format. The columns are separated by tabstops and each line corresponds to one token of the sample (Tokenization was performed with [CAB](https://kaskade.dwds.de/demo/cab/file) available via [Deutschen Textarchivs](http://www.deutschestextarchiv.de)).
 
-In addition to the annotations added by the Redewiedergabe project, the files also contain morpho-syntactic annotation produced by automatic tools that were not developed by the Redewiedergabe project. 
+In addition to the annotations added by the Redewiedergabe project, the files also contain morpho-syntactic annotation produced by automatic tools that were not developed by the Redewiedergabe project.
+
+For a more detailed explanation of the annotation structure see [Annotation structure](https://github.com/redewiedergabe/corpus/wiki/Annotation-structure). 
 
 ## References:  
 * **CAB ("Cascaded Analysis Broker" for error-tolerant linguistic analysis)**: Jurish, B. Finite-state Canonicalization Techniques for Historical German. PhD thesis, Universität Potsdam, 2012 (defended 2011). `URN urn:nbn:de:kobv:517-opus-55789`. [Documentation](http://odo.dwds.de/~moocow/software/DTA-CAB)    
