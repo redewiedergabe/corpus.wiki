@@ -8,4 +8,4 @@
 
 [XML format](https://github.com/redewiedergabe/corpus/wiki/XML)
 
-Statistics for the Beta Release
+[Beta Release statistics](https://github.com/redewiedergabe/corpus/wiki/Beta-release-statistics)
