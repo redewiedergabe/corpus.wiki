@@ -18,7 +18,7 @@ Example: `rwk_digbib_123_2` means: This is the second excerpt drawn from a text 
 | fictional | yes, no                                                                                                   | Is the text sample fictional?                                                                                                                                |
 | text_type | Erzähltext, Kommentar, Anzeige, Reportage, Nachrichten, Biographie, Rezension, Reisebericht/Brief, unsure | Type of the text; if a sample contains several different texts (e.g. Kommentar and Anzeigen), the dominant type is used for classification or the value is set to 'unsure' |
 
-## Meaning of the shorthands for periodicals of source mkhz
+## Shorthands for periodicals of source mkhz
 The shorthands correspond to the names of the [full texts in the DTA archive](http://www.deutschestextarchiv.de/doku/textquellen#mkhz).
 
 | Periodical | Shorthand          |
