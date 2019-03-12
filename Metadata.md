@@ -5,7 +5,7 @@ The corpus consists of several samples. Each sample is a randomly drawn excerpt 
 The file names are structured as follows:
 `rwk_source_textid_samplenumber`
 
-Example: `rwk_digbib_123_2` means: This is the second excerpt drawn from a text with the (project-internal) ID 123. The text comes from the source digbib. 
+Example: `rwk_digbib_123_2` means: This is the second excerpt drawn from a text with the (project-internal) ID 123. The text comes from the source digbib (Digitale Bibliothek). 
  
 # Metadata table
 | Metadatum | Values                                                                                                     | Description                                                                                                                                                      |
