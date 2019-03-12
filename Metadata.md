@@ -6,8 +6,6 @@ The file names are structured as follows:
 `rwk_source_textid_samplenumber`
 
 Example: `rwk_digbib_123_2` means: This is the second excerpt drawn from a text with the (project-internal) ID 123. The text comes from the source digbib. 
-
-If samplenumber is "short" instead of a number, this means that the sample is a complete text (not an excerpt) that is shorter than 500 words (these are always newspaper/magazine texts).
  
 # Metadata table
 | Metadatum | Values                                                                                                     | Description                                                                                                                                                      |
