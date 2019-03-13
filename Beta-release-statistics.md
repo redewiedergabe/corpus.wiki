@@ -30,8 +30,8 @@ In total, the corpus contains 619 samples and 360,974 tokens.
 ## STWR medium
 | Medium  | Number | Percent |
 |---------|--------|---------|
-| speech  | 6003   | 63,7%   |
-| thought | 2241   | 23,8%   |
-| writing | 873    | 9,3%    |
-| ambig   | 302    | 3,2%    |
+| speech  | 6003   | 63.7%   |
+| thought | 2241   | 23.8%   |
+| writing | 873    | 9.3%    |
+| ambig   | 302    | 3.2%    |
 | total  | 9419   |         |
