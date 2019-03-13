@@ -19,7 +19,7 @@ Schema: **tei_rw_beta_corpus.rng**
 | Attribute | Values                                                                                    | Description                                              |
 |----------|------------------------------------------------------------------------------------------|--------------------------------------------------------------------|
 | id       | _number_                                                                                     | ID                                                      |
-| mode     | direct, freeIndirect, indirect, reported (and combinations, separated by whitespace) | STWR type                                                      |
+| mode     | direct, freeIndirect, indirect, reported, indirect freeIndirect | STWR type                                                      |
 | content  | speech, thought, writing (and combinations, separated by whitespace)                 | STWR medium                                                             |
 | level    | _number_ (starts with 1)                                                                                     | nesting depth of this STWR annotation                          |
 | nonFact  | yes/no                                                                                   | non-factual STWR, e.g. negated |
