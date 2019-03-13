@@ -12,7 +12,7 @@ For a more detailed explanation of the annotation structure see [Annotation stru
 # Project-specific TEI extensions
 We created RELAX-NG syntax schema that adapts the TEI Module for Linguistic corpora to the annotation schema of the project Redewiedergabe. The following paragraph lists the extensions we defined.
 
-Schema: **tei_rw_beta_corpus.rng**
+Schema: **tei_rw_corpus.rng**
 
 ## Extensions of the TEI element `<said>`
 
