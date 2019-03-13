@@ -1,4 +1,4 @@
-Folder: xml
+Folder: [beta-release/xml](https://github.com/redewiedergabe/corpus/tree/master/beta-release/xml)
 
 This version of the corpus consists of TEI compliant XML files. Each file contains the text of one sample and the annotations of the project Redewiedergabe.
 
@@ -12,7 +12,7 @@ For a more detailed explanation of the annotation structure see [Annotation stru
 # Project-specific TEI extensions
 We created RELAX-NG syntax schema that adapts the TEI Module for Linguistic corpora to the annotation schema of the project Redewiedergabe. The following paragraph lists the extensions we defined.
 
-Schema: **tei_rw_corpus.rng**
+Schema and Documentation: [beta-release/xml/resources](https://github.com/redewiedergabe/corpus/tree/master/beta-release/xml/resources)
 
 ## Extensions of the TEI element `<said>`
 
