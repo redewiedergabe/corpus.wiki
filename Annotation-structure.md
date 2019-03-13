@@ -28,7 +28,7 @@ These attributes are optional.
 | Attribute | Values                 | Description                                                                      |
 |----------|------------------------|----------------------------------------------------------------------------------|
 | non-fact | yes                    | non-factual STWR, e.g. negated                                                   |
-| border   | state, percept, unspec | borderline cases of STWR (typically for thought representation) e.g. perceptions |
+| border   | state, percept, unspec | borderline cases of STWR (typically for thought representation), e.g. perceptions |
 | prag     | yes                    | STWR with a different pragmatic function, e.g. rhetorical figures                  |
 | metaph   | yes                    | metaphorical STWR                                                                |
 
