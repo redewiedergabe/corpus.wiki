@@ -35,7 +35,7 @@ An overview over the structure of the annotations is available at [Annotation st
 # Size
 At the moment, the beta-release of the corpus is available. At the end of the project (spring 2020), the corpus will be extended and additional annotated material will be made available.
 
-The beta release contains 619 samples and 360,974 tokens. It contains about as many non-fictional as fictional data. 9,451 STWR instances have been annotated, as well as additional information like frames, introductional expressions and speakers. 
+The beta release contains 619 samples and 360,974 tokens. It contains about as many non-fictional as fictional data. 9,451 STWR instances have been annotated, as well as additional information like frames, introductory expressions and speakers. 
 
 [Detailed statistical data](https://github.com/redewiedergabe/corpus/wiki/Beta-release-statistics)
 
