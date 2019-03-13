@@ -18,7 +18,7 @@ In total, the corpus contains 619 samples and 360,974 tokens.
 
 # STWR instances
 ## STWR types
-| Type                    | Number | Percent of tokens covered |
+| Type                    | Number | Percent|
 |------------------------|--------|---------|
 | direct                 | 2929   | 31.1%   |
 | indirect               | 2077   | 22.1%   |
@@ -28,7 +28,7 @@ In total, the corpus contains 619 samples and 360,974 tokens.
 | total                 | 9419   |         |
 
 ## STWR medium
-| Medium  | Number | Percent of tokens covered |
+| Medium  | Number | Percent |
 |---------|--------|---------|
 | speech  | 6003   | 63,7%   |
 | thought | 2241   | 23,8%   |
