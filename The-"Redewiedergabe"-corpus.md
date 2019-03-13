@@ -15,7 +15,7 @@ We ask you to mention the project "Redewiedergabe" regarding the annotation, and
 
 # Text sources
 The "Redewiedergabe" corpus is a historical corpus of fictional and non-fictional texts. These texts were published between 1840-1920 and were compiled from the following three sources: 
-* Narrative texts form the 'Digitalen Bibliothek', converted to TEI format by [project TextGrid](https://textgrid.de/digitale-bibliothek)
+* Narrative texts from the 'Digitalen Bibliothek', converted to TEI format by [project TextGrid](https://textgrid.de/digitale-bibliothek)
 * Texts from the magazine "Die Grenzboten", digitized by [Universitätsbibliothek Bremen](http://brema.suub.uni-bremen.de/grenzboten) (Source: Die Grenzboten: Zeitschrift für Politik, Literatur und Kunst. Berlin: Dt. Verl, 1841-1922. Staats- und Universitätsbibliothek Bremen, Ac 7155 Public Domain Mark 1.0), converted to TEI format by [Deutsche Textarchiv](http://www.deutschestextarchiv.de/doku/textquellen#grenzboten) and OCR-corrected by the project "Redewiedergabe".
 * Texts from the "Mannheimer Korpus Historischer Zeitungen und Zeitschriften" (Mannheim corpus of historical newspapers and magazines), collected by the [Institut for the German Language Mannheim](https://repos.ids-mannheim.de/mkhz-beschreibung.html) and converted by [Deutsche Textarchiv](http://www.deutschestextarchiv.de/doku/textquellen#mkhz).
 
