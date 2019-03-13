@@ -46,7 +46,7 @@ This token has two overlapping annotations:
 * At level 1: direct speech with ID=3
 * At level 2: reported thought with ID=6 and attributes "nonfact" and "border" with the value "state".
 
-# Strukture of the annotations frame, speaker and intexpr
+# Structure of the annotations frame, speaker and intexpr
 These annotations each consist of a name (frame, speaker, intexpr), the character `.` (dot), and the corresponding ID.
 
 Speaker and intexpr can have multiple IDs, which are separated by the character `_` (low dash).
