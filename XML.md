@@ -16,7 +16,7 @@ Schema: **tei_rw_beta_corpus.rng**
 
 ## Extensions of the TEI element `<said>`
 
-| Attribute | Values                                                                                    | Decription                                              |
+| Attribute | Values                                                                                    | Description                                              |
 |----------|------------------------------------------------------------------------------------------|--------------------------------------------------------------------|
 | id       | _number_                                                                                     | ID                                                      |
 | mode     | direct, freeIndirect, indirect, reported (and combinations, separated by whitespace) | STWR type                                                      |
