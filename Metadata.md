@@ -19,7 +19,9 @@ Example: `rwk_digbib_123_2` means: This is the second excerpt drawn from a text 
 | text_type | Erzähltext, Kommentar, Anzeige, Reportage, Nachrichten, Biographie, Rezension, Reisebericht/Brief, unsure | Type of the text; if a sample contains several different texts (e.g. Kommentar and Anzeige), the dominant type is used for classification or the value is set to 'unsure' |
 
 ## Shorthands for periodicals of source mkhz
-The shorthands correspond to the names of the [full texts in the DTA archive](http://www.deutschestextarchiv.de/doku/textquellen#mkhz).
+Example: `mkhz.badener` means: This sample comes from Badener Zeitung.
+
+The shorthands correspond to the shorthands used for the newspapers/magazines in the [DTA archive](http://www.deutschestextarchiv.de/doku/textquellen#mkhz).
 
 | Periodical | Shorthand          |
 |------------------------------------------------------------------------------------------------------------|--------------------|
