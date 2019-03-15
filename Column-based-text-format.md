@@ -49,7 +49,7 @@ This token has two overlapping annotations:
 # Structure of the annotations frame, speaker and intexpr
 These annotations each consist of a name (frame, speaker, intexpr), the character `.` (dot), and the corresponding ID.
 
-Speaker and intexpr can have multiple IDs, which are separated by the character `_` (low dash).
+Speaker can have multiple IDs, which are separated by the character `_` (low dash).
 
 Example:
 
