@@ -4,7 +4,7 @@ Folder: [beta-release/txt](https://github.com/redewiedergabe/corpus/tree/master/
 
 Corpus metadata is available in the file **rw_corpus_metadata** ([tsv format](https://github.com/redewiedergabe/corpus/blob/master/beta-release/txt/rw_corpus_metadata.tsv) or [Excel format](https://github.com/redewiedergabe/corpus/blob/master/beta-release/txt/rw_corpus_metadata.xlsx))
 
-The corpus consists of separated UTF-8 coded files with the file ending "tsv" (tab-separated values). Each file contains a sample in a column-based format. The columns are separated by tabstops and each line corresponds to one token of the sample (Tokenization was performed with [CAB](https://kaskade.dwds.de/demo/cab/file) available via [Deutschen Textarchivs](http://www.deutschestextarchiv.de)).
+The corpus consists of separated UTF-8 coded files with the file ending "tsv" (tab-separated values). Each file contains a sample in a column-based format. The columns are separated by tabstops and each line corresponds to one token of the sample (Tokenization was performed with [CAB](https://kaskade.dwds.de/demo/cab/file) available via [Deutsches Textarchiv](http://www.deutschestextarchiv.de)).
 
 In addition to the annotations added by the Redewiedergabe project, the files also contain morpho-syntactic annotation produced by automatic tools that were not developed by the Redewiedergabe project.
 
