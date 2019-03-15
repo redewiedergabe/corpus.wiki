@@ -55,7 +55,7 @@ Example:
 
 `speaker.12_19`
 
-This token is annotated as speaker with two IDs: 12 and 19 (i.e. this speaker is associated with the STWR annotation with ID 12 as well as the STWR annotation with ID 19).
+This token is annotated as speaker with two IDs: 12 and 19 (i.e. this speaker is associated with the STWR annotation with ID=12 as well as the STWR annotation with ID=19).
 
 
 
