@@ -17,7 +17,7 @@ In total, the corpus contains 619 samples and 360,974 tokens.
 | total | 292                 | 180,894            | 327                       | 180,080                  | 619            | 360,974       |
 
 # STWR instances
-The following tables list the number of annotated STWR instances in the corpus. These instances vary greatly in length, between one token and several sentences. (However, several sentences are only allowed for STWR types direct and freeIndirect.)
+The following tables list the number of annotated STWR instances in the corpus. These instances vary greatly in length, between one token and several sentences. (However, several sentences are only allowed for STWR types direct, freeIndirect and indirect/freeIndirect.)
 
 ## STWR types
 | Type                    | Number | Percent|
