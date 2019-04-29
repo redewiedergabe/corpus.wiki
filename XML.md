@@ -12,7 +12,7 @@ For a more detailed explanation of the annotation structure see [Annotation stru
 # Project-specific TEI extensions
 We created a RELAX-NG syntax schema that adapts the TEI Module for Linguistic corpora to the annotation schema of the project Redewiedergabe. The following paragraph lists the extensions we defined.
 
-Schema and Documentation: [beta-release/xml/resources](https://github.com/redewiedergabe/corpus/tree/master/beta-release/xml/resources)
+Schema and Documentation: [data/xml/resources](https://github.com/redewiedergabe/corpus/tree/master/data/xml/resources)
 
 ## Extensions of the TEI element `<said>`
 
